@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="72" viewBox="0 0 800 72" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 36.5h800" stroke-dasharray="18 4 3 4" stroke-width=".9"/>
+<g stroke-width="1.2">
+<path d="M302 27.5h30v18h-30l-2-2v-14zM332 22.5h42v28h-42zM374 17.5h10v38h-10zM384 21.5h64v30h-64zM448 25.5h32v22h-32zM480 29.5h18l2 2v10l-2 2h-18z"/>
+<rect x="398" y="32.5" width="36" height="8" rx="4"/>
+</g>
+<g stroke-width=".7">
+<path d="M302 27.5v18M480 31.5h20M480 41.5h20M384 19.5V7M448 19.5V7M384 10.5h64M384 10.5l6-1.8v3.6zM448 10.5l-6-1.8v3.6z"/>
+</g>
+<g stroke-width="1.1"><circle cx="140" cy="36.5" r="22"/><circle cx="140" cy="36.5" r="8.5"/><circle cx="660" cy="36.5" r="20"/><circle cx="660" cy="36.5" r="13"/><path d="M657 24v-3h6v3"/></g>
+<g stroke-width=".7"><circle cx="140" cy="36.5" r="15" stroke-dasharray="7 2 1.5 2"/><path d="M140 8v57M660 10v53" stroke-dasharray="12 3 2 3"/></g>
+<g stroke-width=".9"><circle cx="155" cy="36.5" r="2.2"/><circle cx="125" cy="36.5" r="2.2"/><circle cx="140" cy="21.5" r="2.2"/><circle cx="140" cy="51.5" r="2.2"/></g>
+</svg>
