@@ -258,7 +258,7 @@ a,button,label,input,select{touch-action:manipulation}
 .figures.wide{max-width:none;margin:0;gap:0 3rem}
 .build-band .lead{max-width:27rem}
 /* Two diagrams in the same manner: a plate, a bus, and branches. Thin views of the unit are beside them. */
-.paper{--view:light-dark(rgb(0 92 118 / .2),rgb(140 205 225 / .15));--mesh:light-dark(rgb(0 92 118 / .04),rgb(140 205 225 / .03));position:relative;isolation:isolate;overflow:clip;background:linear-gradient(90deg,var(--mesh) 1px,transparent 1px) 50% 0/24px 24px,linear-gradient(var(--mesh) 1px,transparent 1px) 50% 0/24px 24px,linear-gradient(var(--page),var(--tint) 60%)}
+.paper{--view:light-dark(rgb(0 92 118 / .2),rgb(140 205 225 / .15));--mesh:light-dark(rgb(0 92 118 / .04),rgb(140 205 225 / .03));position:relative;isolation:isolate;overflow:clip;background:linear-gradient(90deg,var(--mesh) 1px,transparent 1px) 50% 0/24px 24px,linear-gradient(var(--mesh) 1px,transparent 1px) 50% 0/24px 24px,var(--page)}
 .paper>section+section{padding-top:0}
 .paper>section:first-child{padding-bottom:calc(var(--gap-block)*.6)}
 .plm p{margin-top:.35rem;color:var(--ink-2);line-height:1.4}
